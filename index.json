@@ -1,0 +1,95 @@
+{
+  "mame": [
+    {
+      "file": "jingles/mame/janken-game-acchi-muite-hoi.mp3",
+      "name": "Janken Game Acchi Muite Hoi!"
+    }
+  ],
+  "n3ds": [
+    {
+      "file": "jingles/n3ds/pokemon-omega-ruby.mp3",
+      "name": "Pokemon Omega Ruby"
+    },
+    {
+      "file": "jingles/n3ds/the-legend-of-zelda-majora-s-mask-3d.mp3",
+      "name": "The Legend of Zelda - Majora’s Mask 3D"
+    },
+    {
+      "file": "jingles/n3ds/the-legend-of-zelda-ocarina-of-time-3d.mp3",
+      "name": "The Legend of Zelda - Ocarina of Time 3D"
+    }
+  ],
+  "name": "TedJingles",
+  "nds": [
+    {
+      "file": "jingles/nds/kirby-super-star-ultra.mp3",
+      "name": "Kirby Super Star Ultra"
+    }
+  ],
+  "pc": [
+    {
+      "file": "jingles/pc/cuphead.mp3",
+      "name": "Cuphead"
+    },
+    {
+      "file": "jingles/pc/sonic-generations.mp3",
+      "name": "Sonic Generations"
+    },
+    {
+      "file": "jingles/pc/crosscode.mp3",
+      "name": "CrossCode"
+    },
+    {
+      "file": "jingles/pc/enter-the-dungeon.mp3",
+      "name": "Enter the Dungeon"
+    },
+    {
+      "file": "jingles/pc/kingdom-hearts.mp3",
+      "name": "Kingdom Hearts"
+    }
+  ],
+  "switch": [
+    {
+      "file": "jingles/switch/super-mario-wonder.mp3",
+      "name": "Super Mario Wonder"
+    },
+    {
+      "file": "jingles/switch/rayman-legends.mp3",
+      "name": "Rayman Legends"
+    },
+    {
+      "file": "jingles/switch/marvel-cosmic-invasion.mp3",
+      "name": "MARVEL Cosmic Invasion"
+    },
+    {
+      "file": "jingles/switch/tomodachi-life-living-the-dream.mp3",
+      "name": "Tomodachi Life Living the Dream"
+    },
+    {
+      "file": "jingles/switch/super-mario-3d-world.mp3",
+      "name": "Super Mario 3D World"
+    },
+    {
+      "file": "jingles/switch/sonic-mania.mp3",
+      "name": "Sonic Mania"
+    },
+    {
+      "file": "jingles/switch/pokemon-luminescent-platinum.mp3",
+      "name": "Pokemon Luminescent Platinum"
+    },
+    {
+      "file": "jingles/switch/super-mario-odyssey.mp3",
+      "name": "Super Mario Odyssey"
+    },
+    {
+      "file": "jingles/switch/persona-4-golden.mp3",
+      "name": "Persona 4 Golden"
+    }
+  ],
+  "wiiu": [
+    {
+      "file": "jingles/wiiu/tekken-tag-tournament-2.mp3",
+      "name": "Tekken Tag Tournament 2"
+    }
+  ]
+}
